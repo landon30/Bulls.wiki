@@ -16,11 +16,11 @@
   + 编辑.gitignore 忽略如.project/.classpath等
 
 ```
->git init
+> git init
 Initialized empty Git repository in /git-sample/.git/
->git remote -v
->git remote add origin git@gitlab.playcrab-inc.com:achilles/newbie.git
->git remote -v
+> git remote -v
+> git remote add origin git@gitlab.playcrab-inc.com:achilles/newbie.git
+> git remote -v
 origin  git@gitlab.playcrab-inc.com:achilles/newbie.git (fetch)
 origin  git@gitlab.playcrab-inc.com:achilles/newbie.git (push)
 ```
@@ -128,7 +128,6 @@ origin  git@gitlab.playcrab-inc.com:achilles/newbie.git (push)
 > >
 > > 需要从tag创建一个分支
 >
-> [版本号规范](http://gitlab.playcrab-inc.com/achilles/newbie/wikis/version-code)
 
 ## 进阶技巧
 

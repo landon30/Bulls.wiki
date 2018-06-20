@@ -1,1 +1,1 @@
-![](https://github.com/landon30/Bulls/blob/master/upload/Java-GameServer-Practice.png)
+![](https://github.com/landon30/Bulls/blob/master/upload/Java-GameServer-Practice.svg)

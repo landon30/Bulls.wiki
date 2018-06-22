@@ -10,3 +10,6 @@
 + [Java游戏服务器实战概述](https://github.com/landon30/Bulls/wiki/java-gameserver-practice)
 + [游戏服务器数据存储策略和宕机保护](https://github.com/landon30/Bulls/wiki/gameserver-save-strategy)
 + [游戏服务器之Java进阶实战（HotSwap/Script/JVM）](https://github.com/landon30/Bulls/wiki/gameserver-java-advanced)
+
+## Java解惑系列
++ [关于Java log库、console、stdout、stderr、nohup.out之间的关系](https://github.com/landon30/Bulls/wiki/java-log-detail)

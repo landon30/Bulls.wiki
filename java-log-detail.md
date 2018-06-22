@@ -1,4 +1,4 @@
-## 关于Java log库/console/stdout/stderr/nohup.out之间的关系
+## 关于Java log库、console、stdout、stderr、nohup.out之间的关系
 1. 为什么讨论这个问题
 	+ 因为项目会引用一些第三方库,而第三方库本身会用一些log库，而这些log库可能不是slf4j,如jedis用的是jul(java.util.logging)
 	+ 而实际线上部署的比如会用nohup会将console的输出包括stdout/stderr都会给清空(重定向到/dev/null),这样对于第三方库的控制台输出就看不到日志了

@@ -12,7 +12,7 @@
 + [游戏服务器之Java进阶实战（HotSwap/Script/JVM）](https://github.com/landon30/Bulls/wiki/gameserver-java-advanced)
 
 ## Java解惑系列
-+ [关于Java log库、console、stdout、stderr、nohup.out之间的关系](https://github.com/landon30/Bulls/wiki/java-log-detail)
++ [Java日志输出之console、stdout、stderr、nohup.out、三方日志库](https://github.com/landon30/Bulls/wiki/java-log-detail)
 + [foreach-remove不一定抛出ConcurrentModificationException](https://github.com/landon30/Bulls/wiki/foreach-remove-concurrentmodificationexception)
 
 ## 游戏服务器日常问题分享

@@ -72,7 +72,7 @@
 
 1. Bean Scripting Framework
 2. JSR223
-3. JS/Groovy/Scala/Colojure/JEXL/BeanShell/Kotlin
+3. JS/Groovy/Scala/Clojure/JEXL/BeanShell/Kotlin
 4. 游戏服务器实战
 
 ### BSF
@@ -93,7 +93,7 @@
    + Rhino -> Nashorn
    + jjs
    + 内置
-2. Groovy/Scala/Cojojure
+2. Groovy/Scala/Clojure
    + 三大脚本语言
 3. JEXL
    + 表达式引擎

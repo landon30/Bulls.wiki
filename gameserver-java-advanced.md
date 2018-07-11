@@ -87,7 +87,7 @@
 2. javax.script
 3. 使用统一规范在JVM上执行脚本
 
-### JS/Groovy/Scala/Colojure/JEXL/BeanShell/Kotlin
+### JS/Groovy/Scala/Clojure/JEXL/BeanShell/Kotlin
 
 1. JS
    + Rhino -> Nashorn

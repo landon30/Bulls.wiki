@@ -31,6 +31,13 @@
 
 ---
 
+## 示意图1
+![](https://github.com/landon30/Bulls/blob/master/upload/profiling-sample-1.png)
+
+## 示意图2
+![](https://github.com/landon30/Bulls/blob/master/upload/profiling-sample-2.png)
+
+
 ## 性能三部曲
 * 性能监控
 	+ 系统监控

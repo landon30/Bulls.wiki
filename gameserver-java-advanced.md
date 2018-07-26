@@ -22,8 +22,7 @@
 
 ### 图解classloader
 ![](https://github.com/landon30/Bulls/blob/master/upload/classloader-1.png)
-
-![](https://github.com/landon30/Bulls/blob/master/upload/classloader-2.png)
+![](https://github.com/landon30/Bulls/blob/master/upload/classloder-2.png)
 
 ### hotswap的几种实现方式
 

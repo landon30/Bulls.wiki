@@ -20,6 +20,10 @@
    + 每个类加载器有自己的名字空间，对于同一个类加载器实例来说，名字相同的类只能存在一个，并且仅加载一次。不管该类有没有变化，下次再需要加载时，它只是从自己的缓存中直接返回已经加载过的类引用
    + 即使是同一个类文件，如果是由不同的类加载器实例加载的，那么它们的类型是不相同的；因为相同的字节码如果由不同的类加载器来加载并定义的话，则所得到的Class类对象是不相同的
 
+### 图解classloader
+![](https://github.com/landon30/Bulls/blob/master/upload/classloader-1.png)
+![](https://github.com/landon30/Bulls/blob/master/upload/classloader-2.png)
+
 ### hotswap的几种实现方式
 
 1. 自定义classloader实现
@@ -42,6 +46,17 @@
    + 部分业务逻辑直接通过脚本实现 通常脚本已'内置实现'hotswap
 5. 注意
    + redefinition is limited only to changing method bodies
+
+## CustomClassLoader sample
+1. HotSwapClassLoader
+  + 自定义类加载器
+  + 加载指定目录的class
+2. IShopService
+  + 某业务接口
+3. checkHotswap
+  + 线上发现shopservice的方法实现出错，需要hotswap
+
+![](https://github.com/landon30/Bulls/blob/master/upload/hotswap-sample.png)
 
 ### jrebel/spring loaded/dcevm/jpda/osgi
 
@@ -125,7 +140,9 @@
 4. 游戏服务器实战
 
 ### JVM内存区域概述
+![](https://github.com/landon30/Bulls/blob/master/upload/jvm-summary.png)
 
+### JVM内存区域细节
 1. The pc Register、Java Virtual Machine Stacks、Heap、Method Area、Run-Time Constant Pool、Native Method Stacks
 2. IntegerCache、String.intern
 3. PermGen -> Metaspace

@@ -44,7 +44,8 @@ public class HelloSever
 4. 简单说明
     - 上面三种方式关闭终端后，HelloServer都会在后台一直运行
     - 可以看到2的方式其实是最简单的
-5. 其他方式可以考虑setsid或者jvm通过参数忽略信号或者通过python启动等
+    - 使用nohup通常要将标准输出和标准错误的日志重定向到/dev/null，因为线上会有如logback的日志组件记录日志追加到文件
+5. 其他方式可以考虑setsid或者jvm通过参数忽略信号或者使用python的方式
 
 
 ## 原理分析
@@ -66,7 +67,35 @@ public class HelloSever
     + 则当关闭终端时，用trap忽略了sighup信号
 
 
+
+## 使用python
+- 可以使用python启动java，相对sh，pyhon更强大，直接看例子
+    + 本例是引入了一个sh的库,先获取java命令，然后通过bake指定参数
+    + 最后一步很重要，即指定标准输出重定向和设置后台运行
+    + _bg参数即可实现忽略SIGHUP
+    + 注意：python启动后结束，重定向的日志不再输出(所以线上环境完全不建议使用System.out)
+
+```
+#!/usr/bin/env python
+#coding=utf8
+
+import sh
+import time
+
+java = sh.Command("java")
+run = java.bake("HelloServer")
+run(_out="py.out",_bg=True)
+
+time.sleep(10)
+```
+
+## 总结
+1. 推荐优先使用python的方式运行Java进程
+2. 其次使用shell执行'java &'
+
+
 ## 参考
 1. [Linux kill & Java shutdownhook](https://github.com/landon30/Bulls/wiki/linux-kill-&-java-shutdownhook)
 2. [SIGHUP信号与控制终端](https://blog.csdn.net/cugxueyu/article/details/2046565)
 3. [Linux 技巧：让进程在后台可靠运行的几种方法](https://www.ibm.com/developerworks/cn/linux/l-cn-nohup/index.html)
+4. [Python sh库用法](https://amoffat.github.io/sh/usage.html)

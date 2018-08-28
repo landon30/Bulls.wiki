@@ -75,19 +75,19 @@ public class HelloSever
     + _bg参数即可实现忽略SIGHUP
     + 注意：python启动后结束，重定向的日志不再输出(所以线上环境完全不建议使用System.out)
 
-```
-#!/usr/bin/env python
-#coding=utf8
-
-import sh
-import time
-
-java = sh.Command("java")
-run = java.bake("HelloServer")
-run(_out="py.out",_bg=True)
-
-time.sleep(10)
-```
+	```
+	#!/usr/bin/env python
+	#coding=utf8
+	
+	import sh
+	import time
+	
+	java = sh.Command("java")
+	run = java.bake("HelloServer")
+	run(_out="py.out",_bg=True)
+	
+	time.sleep(10)
+	```
 
 ## 总结
 1. 推荐优先使用python的方式运行Java进程

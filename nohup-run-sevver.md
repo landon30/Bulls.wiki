@@ -69,7 +69,7 @@ public class HelloSever
 
 
 ## 使用python
-- 可以使用python启动java，相对sh，pyhon更强大，直接看例子
+- 可以使用python启动java，相比shell，pyhon更强大，直接看例子
     + 本例是引入了一个sh的库,先获取java命令，然后通过bake指定参数
     + 最后一步很重要，即指定标准输出重定向和设置后台运行
     + _bg参数即可实现忽略SIGHUP

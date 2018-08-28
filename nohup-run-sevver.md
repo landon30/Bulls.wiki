@@ -99,3 +99,4 @@ public class HelloSever
 2. [SIGHUP信号与控制终端](https://blog.csdn.net/cugxueyu/article/details/2046565)
 3. [Linux 技巧：让进程在后台可靠运行的几种方法](https://www.ibm.com/developerworks/cn/linux/l-cn-nohup/index.html)
 4. [Python sh库用法](https://amoffat.github.io/sh/usage.html)
+5. [Java的一些日志实现细节](https://github.com/landon30/Bulls/wiki/java-log-detail)

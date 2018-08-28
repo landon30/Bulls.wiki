@@ -44,7 +44,7 @@ public class HelloSever
 4. 简单说明
     - 上面三种方式关闭终端后，HelloServer都会在后台一直运行
     - 可以看到2的方式其实是最简单的
-5. 其他方式可以考虑setsid或者jvm通过参数忽略信号等
+5. 其他方式可以考虑setsid或者jvm通过参数忽略信号或者通过python启动等
 
 
 ## 原理分析

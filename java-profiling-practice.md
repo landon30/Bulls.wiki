@@ -90,6 +90,21 @@
 
 ---
 
+## 实战举例
++ 客服反馈线上玩家卡
++ 常规操作  
+    > ssh online_server  
+    > top(1/P/M)  
+    > jps  
+    > jinfo pid  
+    > jstat –gcutil pid  
+    > jmap –heap pid/jmap –histo pid  
+    > top –Hp pid(nid)  
+    > printf 0x%x tid  
+    > jstack pid | grep nid –A 10  
++ 一键脚本
+    - https://github.com/oldratlee/useful-scripts/  
+
 ## 细节分析
 * CPU异常
 	+ 复杂的CPU运算

@@ -8,6 +8,7 @@
 + [JVM crash when overwritten running jar](https://github.com/landon30/Bulls/wiki/jvm-crash-overwritten)
 + [神奇的Java'僵尸'进程问题](https://github.com/landon30/Bulls/wiki/java-defunct)
 + [fastJson与一起堆内存溢出'血案'](https://github.com/landon30/Bulls/wiki/fastjson-heap-oom)
++ [quartz线程blocked](https://github.com/landon30/Bulls/wiki/quartz-blocked)
 
 ## Java游戏服务器开发实战系列
 + [Java游戏服务器实战概述](https://github.com/landon30/Bulls/wiki/java-gameserver-practice)

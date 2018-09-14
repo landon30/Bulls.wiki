@@ -26,6 +26,7 @@
 + [随机数阻塞问题](https://github.com/landon30/Bulls/wiki/securerandom-slow)
 + [Java8时间API使用不当的问题](https://github.com/landon30/Bulls/wiki/java8-time-problems)
 + [protobuf压缩的问题](https://github.com/landon30/Bulls/wiki/protobuf-compress)
++ [排序异常](https://github.com/landon30/Bulls/wiki/sort-exception)
 
 ## JNI/lua系列
 + [JNI测试](https://github.com/landon30/Bulls/wiki/jni-cpp-build)

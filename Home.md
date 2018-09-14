@@ -14,7 +14,7 @@
 + [Java日志最佳实践-游戏项目](https://github.com/landon30/Bulls/wiki/java-log-practice)
 
 ## Java游戏服务器日常系列
-+ [Java日志输出之console、stdout、stderr、nohup.out、三方日志库](https://github.com/landon30/Bulls/wiki/java-log-detail)
++ [Java日志输出的一些概念](https://github.com/landon30/Bulls/wiki/java-log-detail)
 + [foreach-remove不一定抛出ConcurrentModificationException](https://github.com/landon30/Bulls/wiki/foreach-remove-concurrentmodificationexception)
 + [Linux kill & Java shutdownhook](https://github.com/landon30/Bulls/wiki/linux-kill-&-java-shutdownhook)
 + [Java中浮点数精度问题](https://github.com/landon30/Bulls/wiki/java-float-double-precision)

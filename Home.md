@@ -17,8 +17,9 @@
 + [Java日志输出之console、stdout、stderr、nohup.out、三方日志库](https://github.com/landon30/Bulls/wiki/java-log-detail)
 + [foreach-remove不一定抛出ConcurrentModificationException](https://github.com/landon30/Bulls/wiki/foreach-remove-concurrentmodificationexception)
 + [Linux kill & Java shutdownhook](https://github.com/landon30/Bulls/wiki/linux-kill-&-java-shutdownhook)
-+ [Java中float和double精度问题](https://github.com/landon30/Bulls/wiki/java-float-double-precision)
++ [Java中浮点数精度问题](https://github.com/landon30/Bulls/wiki/java-float-double-precision)
 + [关闭终端进程不退出的方法](https://github.com/landon30/Bulls/wiki/nohup-run-sevver)
++ [随机数阻塞问题](https://github.com/landon30/Bulls/wiki/securerandom-slow)
 
 ## 招聘面试系列
 + [我招聘Java初中级工程师的10个笔试题目](https://github.com/landon30/Bulls/wiki/ten-java-written-test)

@@ -18,6 +18,7 @@
 + [游戏服务器之Java进阶实战（HotSwap/Script/JVM）](https://github.com/landon30/Bulls/wiki/gameserver-java-advanced)
 + [Java I/O 之Netty实战](https://github.com/landon30/Bulls/wiki/java-io-netty-practice)
 + [Java日志最佳实践-游戏项目](https://github.com/landon30/Bulls/wiki/java-log-practice)
++ [Java项目Mongo问题总结](https://github.com/landon30/Bulls/wiki/java-mongo-summary)
 
 ## Java游戏服务器日常系列
 + [Java日志输出的一些概念](https://github.com/landon30/Bulls/wiki/java-log-detail)

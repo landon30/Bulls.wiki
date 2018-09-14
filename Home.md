@@ -20,5 +20,5 @@
 + [Java中float和double精度问题](https://github.com/landon30/Bulls/wiki/java-float-double-precision)
 + [关闭终端进程不退出的方法](https://github.com/landon30/Bulls/wiki/nohup-run-sevver)
 
-## 招聘分享
+## 招聘面试系列
 + [我招聘Java初中级工程师的10个笔试题目](https://github.com/landon30/Bulls/wiki/ten-java-written-test)

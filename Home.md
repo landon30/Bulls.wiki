@@ -6,6 +6,7 @@
 + [Java调优系列之工具篇之btrace、gperftools](https://github.com/landon30/Bulls/wiki/java-profiling-tools)
 + [JVM内存调优系列之非典型术语介绍(shallow/retained/rss/reserved/committed)](https://github.com/landon30/Bulls/wiki/jvm-memory-detail)
 + [JVM crash when overwritten running jar](https://github.com/landon30/Bulls/wiki/jvm-crash-overwritten)
++ [神奇的Java'僵尸'进程问题](https://github.com/landon30/Bulls/wiki/java-defunct)
 
 ## Java游戏服务器开发实战系列
 + [Java游戏服务器实战概述](https://github.com/landon30/Bulls/wiki/java-gameserver-practice)

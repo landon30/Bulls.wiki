@@ -30,6 +30,7 @@
 ## JNI系列
 + [JNI测试](https://github.com/landon30/Bulls/wiki/jni-cpp-build)
 + [Java调用JNI路径总结](https://github.com/landon30/Bulls/wiki/jni-path)
++ [System.loadLibrary异常](https://github.com/landon30/Bulls/wiki/jni-loadLibrary-exception)
 
 ## 招聘面试系列
 + [我招聘Java初中级工程师的10个笔试题目](https://github.com/landon30/Bulls/wiki/ten-java-written-test)

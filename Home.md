@@ -24,6 +24,7 @@
 + [Java中浮点数精度问题](https://github.com/landon30/Bulls/wiki/java-float-double-precision)
 + [关闭终端进程不退出的方法](https://github.com/landon30/Bulls/wiki/nohup-run-sevver)
 + [随机数阻塞问题](https://github.com/landon30/Bulls/wiki/securerandom-slow)
++ [Java8时间API使用不当的问题](https://github.com/landon30/Bulls/wiki/java8-time-problems)
 
 ## 招聘面试系列
 + [我招聘Java初中级工程师的10个笔试题目](https://github.com/landon30/Bulls/wiki/ten-java-written-test)

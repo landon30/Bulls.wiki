@@ -132,6 +132,7 @@
    # 之前出现过的oom-killer问题
    1. python进程占用内存较高，触发了oom-killer，killer了java进程
    2. java进程越来越多的临时对象进入ou，但是一直未触发fgc(但此时res可能已经很高)，此时mongod触发存库，也占用内存，触发了oom-killer(单机集群)
+   3. 可以强制执行一次fgc 如通过jmap histo:live或者jcmd pid GC.run或者System.gc
    ```
 
 4. 数据库统计

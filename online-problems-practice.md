@@ -20,7 +20,6 @@
      - threadpool#queue size
      - method execute time(logic handler/db save/db load/startup/shutdown/login/logout)
      - error log
-     - crash log
    - jvm 参数(jstat/jmx)
      - class
      - S0C    S1C    S0U    S1U      EC       EU        OC         OU       MC     MU    CCSC   CCSU   YGC     YGCT    FGC    FGCT     GCT

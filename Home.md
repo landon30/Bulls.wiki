@@ -34,6 +34,7 @@
 + [Java8时间API使用不当的问题](https://github.com/landon30/Bulls/wiki/java8-time-problems)
 + [protobuf压缩的问题](https://github.com/landon30/Bulls/wiki/protobuf-compress)
 + [排序异常](https://github.com/landon30/Bulls/wiki/sort-exception)
++ [世界boss卡服务器问题](https://github.com/landon30/Bulls/wiki/worldboss-blocked-problems)
 
 ## JNI/Lua系列
 + [JNI测试](https://github.com/landon30/Bulls/wiki/jni-cpp-build)

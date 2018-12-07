@@ -81,7 +81,6 @@
 
 1. 线上业务逻辑代码出bug，需要动态修复，绝大多数bug都是方法实现出错
 2. 使用Instrumentation最方便
-3. com.playcrab:CHR
 
 ## JVM Scripting Languages
 

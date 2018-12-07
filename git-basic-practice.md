@@ -19,10 +19,10 @@
 > git init
 Initialized empty Git repository in /git-sample/.git/
 > git remote -v
-> git remote add origin git@gitlab.playcrab-inc.com:achilles/newbie.git
+> git remote add origin git@gitlab.xxx-inc.com:achilles/yyy.git
 > git remote -v
-origin  git@gitlab.playcrab-inc.com:achilles/newbie.git (fetch)
-origin  git@gitlab.playcrab-inc.com:achilles/newbie.git (push)
+origin  git@gitlab.xxx-inc.com:achilles/yyy.git (fetch)
+origin  git@gitlab.xxx-inc.com:achilles/yyy.git (push)
 ```
 
 * 直接clone仓库到本地 然后本地新建工程 即自动执行了local和remote的关联
@@ -43,7 +43,7 @@ origin  git@gitlab.playcrab-inc.com:achilles/newbie.git (push)
 * 远程仓库
   + git remote -v
   + fork出来一个仓库 需要添加源仓库为上游
-    > git remote add kof git@gitlab.playcrab-inc.com:fucan/Revenants.git
+    > git remote add kof git@gitlab.xxx-inc.com:yyy/zzz.git
     > git fetch kof
     > Remote Tracking
     > > origin/master

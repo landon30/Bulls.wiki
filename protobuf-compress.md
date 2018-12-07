@@ -1,5 +1,5 @@
 ### proto消息过长
-* AchillesWeakNetFilter#filterWrite
+* BullsWeakNetFilter#filterWrite
    > GC_SUDDENCRIME_ATTACK_RESULT = 70012
    > 击杀结果包括战报(十几个Round)
    > netMessage.getData().length = 52826

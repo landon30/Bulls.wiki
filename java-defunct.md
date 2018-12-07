@@ -100,7 +100,7 @@ kill $pid
 + 启动start_tail.sh 然后ctrl+z
 
 ```
-[xx@achilles deploy_defunct]$ sh start_tail.sh 
+[xx@bulls deploy_defunct]$ sh start_tail.sh 
 3974
 nohup: appending output to `nohup.out'
 defunct2
@@ -111,44 +111,44 @@ defunct2
 + 启动stop.sh 发现进程(3974)无法被stop
 
 ```
-[xx@achilles deploy_defunct]$ sh stop.sh
+[xx@bulls deploy_defunct]$ sh stop.sh
 3974
-[xx@achilles deploy_defunct]$ jps
+[xx@bulls deploy_defunct]$ jps
 4146 Jps
 3974 Defunct2
-12790 SpursLauncher
-3726 SpursLauncher
+12790 MavsLauncher
+3726 MavsLauncher
 ```
 
 + 使用kill -9 尝试杀死进程 此时发现进程已经是defunct了
 
 ```
-[xx@achilles deploy_defunct]$ kill -9 3974
-[xx@achilles deploy_defunct]$ jps
+[xx@bulls deploy_defunct]$ kill -9 3974
+[xx@bulls deploy_defunct]$ jps
 3974 Defunct2
-12790 SpursLauncher
+12790 MavsLauncher
 4314 Jps
-3726 SpursLauncher
-[xx@achilles deploy_defunct]$ ps -el | grep 3974
+3726 MavsLauncher
+[xx@bulls deploy_defunct]$ ps -el | grep 3974
 0 Z   500  3974  3973  0  80   0 -     0 exit   pts/4    00:00:00 java <defunct>
 ```
 
 + 此时 只要使用fg命令 从后台调到前台 然后按下ctrl+c 则僵尸进程进程自动消失
 
 ```
-[xx@achilles deploy_defunct]$ ps -el | grep 3974
+[xx@bulls deploy_defunct]$ ps -el | grep 3974
 0 Z   500  3974  3973  0  80   0 -     0 exit   pts/4    00:00:00 java <defunct>
-[xx@achilles deploy_defunct]$ fg
+[xx@bulls deploy_defunct]$ fg
 sh start_tail.sh
 ^C
-[xx@achilles deploy_defunct]$ ps -el | grep 3974
+[xx@bulls deploy_defunct]$ ps -el | grep 3974
 ```
 
 ## 神奇的ctrl+z 复现游戏服务器defunct
 + 启动脚本(有tail) 等待一段时间(将所有服务器全部开启)  并ctrl+z
 
 ```
-[xx@achilles spurs-2]$ sh start.sh
+[xx@bulls mavs-2]$ sh start.sh
 ......
 ^Z
 [1]+  Stopped                 sh start.sh
@@ -157,17 +157,17 @@ sh start_tail.sh
 + 此时执行shutdown.sh 发现没有任何反应(卡住) 无奈ctrl+c
 
 ```
-[xx@achilles spurs-2]$ sh shutdown.sh 
+[xx@bulls mavs-2]$ sh shutdown.sh 
 ^C
-[xx@achilles spurs-2]$ jps
-9667 SpursLauncher
+[xx@bulls mavs-2]$ jps
+9667 MavsLauncher
 9796 Jps
-[xx@achilles spurs-2]$ ll /proc/9667 | grep cwd
-lrwxrwxrwx  1 xx xx 0 Dec  5 17:32 cwd -> /data/home/user00/xx/achilles/backend/spurs-2
+[xx@bulls mavs-2]$ ll /proc/9667 | grep cwd
+lrwxrwxrwx  1 xx xx 0 Dec  5 17:32 cwd -> /data/home/user00/xx/bulls/backend/mavs-2
 
-[xx@achilles spurs-2]$ ps -el | grep 9667
+[xx@bulls mavs-2]$ ps -el | grep 9667
 0 T   500  9667  9666  7  80   0 - 1442848 signal pts/6  00:00:07 java
-[xx@achilles spurs-2]$ ps -el | grep 9666
+[xx@bulls mavs-2]$ ps -el | grep 9666
 0 T   500  9666  8959  0  80   0 - 26521 signal pts/6    00:00:00 sh
 0 T   500  9667  9666  7  80   0 - 1442848 signal pts/6  00:00:07 java
 0 T   500  9669  9666  0  80   0 - 25241 signal pts/6    00:00:00 tail
@@ -176,26 +176,26 @@ lrwxrwxrwx  1 xx xx 0 Dec  5 17:32 cwd -> /data/home/user00/xx/achilles/backend/
 + 此时执行jstack 也发现没有任何反应(卡住) 无奈ctrl+c
 
 ```
-[xx@achilles spurs-2]$ jstack 9667
+[xx@bulls mavs-2]$ jstack 9667
 ^C
 ```
 
 + 此时执行kill -9 此时java进程已经变为了僵尸进程
 
 ```
-[xx@achilles spurs-2]$ kill -9 9667
-[xx@achilles spurs-2]$ ps -el | grep 9667
+[xx@bulls mavs-2]$ kill -9 9667
+[xx@bulls mavs-2]$ ps -el | grep 9667
 0 Z   500  9667  9666  1  80   0 -     0 exit   pts/6    00:00:07 java <defunct>
 ```
 
 + 此时用fg将暂停的脚本恢复 然后ctrl+c 则僵尸进程消失 顺利被回收
 
 ```
-[xx@achilles spurs-2]$ fg
+[xx@bulls mavs-2]$ fg
 sh start.sh
 ^C
-[xx@achilles spurs-2]$ ps -el | grep 9666
-[xx@achilles spurs-2]$ ps -el | grep 9667
+[xx@bulls mavs-2]$ ps -el | grep 9666
+[xx@bulls mavs-2]$ ps -el | grep 9667
 ```
 
 ## 总结1

@@ -173,7 +173,7 @@
    - Starting tracking the heap
 3. 查看heap是否生成
    - $ ll /tmp | grep .heap
-   - -rw-rw-r--  1 playcrab playcrab 1048574 Jun 13 16:24 nonheapleak_28759.0001.heap
+   - -rw-rw-r--  1 xxx xxx 1048574 Jun 13 16:24 nonheapleak_28759.0001.heap
 4. 分析heap
    - pprof --text $JAVA_HOME/bin/java /tmp/nonheapleak_28759.0001.heap
 
@@ -181,7 +181,7 @@
 ## gperftools结果展示
 1. 结果展示  
 ```
-Using local file /data/home/user00/playcrab/usr/jdk/bin/java.
+Using local file /data/home/user00/xxx/usr/jdk/bin/java.
 Using local file /tmp/nonheapleak_28759.0003.heap.
 Total: 300.2 MB
    281.9  93.9%  93.9%    281.9  93.9% deflateInit2_
@@ -220,10 +220,10 @@ Total: 300.2 MB
 ```
 $ date
 2018年 06月 14日 星期四 22:39:43 CST
-[playcrab@achilles landon]$ sh nonHeapLeak.sh
+[xxx@achilles landon]$ sh nonHeapLeak.sh
 $ ll /tmp/*.heap
--rw-rw-r-- 1 playcrab playcrab 1048562 6月  14 22:45 /tmp/nonheapleak_10821.0001.heap
--rw-rw-r-- 1 playcrab playcrab 1048563 6月  14 22:51 /tmp/nonheapleak_10821.0002.heap
+-rw-rw-r-- 1 xxx xxx 1048562 6月  14 22:45 /tmp/nonheapleak_10821.0001.heap
+-rw-rw-r-- 1 xxx xxx 1048563 6月  14 22:51 /tmp/nonheapleak_10821.0002.heap
 
 ```
 

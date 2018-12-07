@@ -144,9 +144,9 @@ V  [libjvm.so+0x910ee8]  java_start(Thread*)+0x108
 ```
 * lambda$
 ```
-com.xx.achilles.spurs.gs.model.combat.CombatService$$Lambda$143
-com.xx.achilles.spurs.gs.model.raid.daily.DailyRaidManager$$Lambda$142
-com.xx.achilles.spurs.gs.model.daily.DailyManager$$Lambda$141
+com.xx.zz.mavs.gs.model.combat.CombatService$$Lambda$143
+com.xx.zz.mavs.gs.model.raid.daily.DailyRaidManager$$Lambda$142
+com.xx.zz.mavs.gs.model.daily.DailyManager$$Lambda$141
 ...
 ```
 * mat#class loader explorer

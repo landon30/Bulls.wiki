@@ -40,8 +40,8 @@ j  org.reflections.util.ConfigurationBuilder.build([Ljava/lang/Object;)Lorg/refl
 j  org.reflections.Reflections.<init>([Ljava/lang/Object;)V+2
 j  org.reflections.Reflections.<init>(Ljava/lang/String;[Lorg/reflections/scanners/Scanner;)V+13
 j  com.xx.common.dataconfig.DataConfigService.loadAllConfigsFromJSON(Ljava/lang/String;Ljava/lang/String;)V+40
-j  com.xx.achilles.spurs.agent.GameServerAgent.loadConfigRelated()V+21
-j  com.xx.achilles.spurs.gs.servlets.DevOpsHttpHandler.reload(Ljavax/servlet/http/HttpServletRequest;)Ljava/lang/String;+10
+j  com.xx.zz.mavs.agent.GameServerAgent.loadConfigRelated()V+21
+j  com.xx.zz.mavs.gs.servlets.DevOpsHttpHandler.reload(Ljavax/servlet/http/HttpServletRequest;)Ljava/lang/String;+10
 v  ~StubRoutines::call_stub
 J 3000  sun.reflect.NativeMethodAccessorImpl.invoke0(Ljava/lang/reflect/Method;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object; (0 bytes) @ 0x00007fd373c5bb77 [0x00007fd373c5bb00+0x77]
 J 7233 C2 sun.reflect.NativeMethodAccessorImpl.invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object; (104 bytes) @ 0x00007fd3736c9470 [0x00007fd3736c9400+0x70]
@@ -111,7 +111,7 @@ The clean solution here is to bring the ZIP format support code from native to J
 	+ 有兴趣可以使用GDB去调试一下具体出错的jni代码
 
 ```
-[xx@achilles landon]$ java ZipCrashTest
+[xx@zz landon]$ java ZipCrashTest
 Exception in thread "main" java.lang.NullPointerException: entry
         at java.util.zip.ZipFile.getInputStream(ZipFile.java:347)
 ```

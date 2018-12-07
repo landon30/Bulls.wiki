@@ -19,10 +19,10 @@
 > git init
 Initialized empty Git repository in /git-sample/.git/
 > git remote -v
-> git remote add origin git@gitlab.xxx-inc.com:achilles/yyy.git
+> git remote add origin git@gitlab.xxx-inc.com:zz/yyy.git
 > git remote -v
-origin  git@gitlab.xxx-inc.com:achilles/yyy.git (fetch)
-origin  git@gitlab.xxx-inc.com:achilles/yyy.git (push)
+origin  git@gitlab.xxx-inc.com:zz/yyy.git (fetch)
+origin  git@gitlab.xxx-inc.com:zz/yyy.git (push)
 ```
 
 * 直接clone仓库到本地 然后本地新建工程 即自动执行了local和remote的关联

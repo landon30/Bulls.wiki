@@ -43,15 +43,15 @@ origin  git@gitlab.xxx-inc.com:zz/yyy.git (push)
 * 远程仓库
   + git remote -v
   + fork出来一个仓库 需要添加源仓库为上游
-    > git remote add kof git@gitlab.xxx-inc.com:yyy/zzz.git
-    > git fetch kof
+    > git remote add mavs git@gitlab.xxx-inc.com:yyy/zzz.git
+    > git fetch mavs
     > Remote Tracking
     > > origin/master
-    > > kof/master
+    > > mavs/master
   + git fetch [remote-name]
     > 从远程仓库抓取数据
     > fetch 命令只是将远端的数据拉到本地仓库，并不自动合并到当前工作分支
-    > git merge kof/master
+    > git merge mavs/master
   + 默认情况下 git clone 命令本质上就是自动创建了本地的 master 分支用于跟踪远程仓库中的 master 分支（假设远程仓库确实有 master 分支）
   + git pull
   + git push [remote-name] <local_branch>:<remote_branch> 

@@ -140,7 +140,7 @@
    # mongo统计
    mongostat -h xxx:40001  -u 'uuu' -p ppp--authenticationDatabase admin -n 10
    
-   mongotop -h 10.3.11.22:40001  -u 'achilles' -p 5364e02856f513 --authenticationDatabase admin -n 1
+   mongotop -h xxx:40001  -u 'yy' -p ppp --authenticationDatabase admin -n 1
    
    db.serverStatus();
    db.stats();

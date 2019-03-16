@@ -1,8 +1,3 @@
-## 工具篇系列
-+ [Git基础实践](https://github.com/landon30/Bulls/wiki/git-basic-practice)
-+ [Markdown基础](https://github.com/landon30/Bulls/wiki/markdown-basic)
-+ [wget批量下载gitlab上传的文件](https://github.com/landon30/Bulls/wiki/wget-batch-download-gitlab-uploads)
-
 ## Java游戏服务器调优系列
 + [Java游戏服务器调优实践](https://github.com/landon30/Bulls/wiki/java-profiling-practice)
 + [Java调优系列之工具篇之btrace、gperftools](https://github.com/landon30/Bulls/wiki/java-profiling-tools)
@@ -36,6 +31,11 @@
 + [protobuf压缩的问题](https://github.com/landon30/Bulls/wiki/protobuf-compress)
 + [排序异常](https://github.com/landon30/Bulls/wiki/sort-exception)
 + [世界boss卡服务器问题](https://github.com/landon30/Bulls/wiki/worldboss-blocked-problems)
+
+## 工具篇系列
++ [Git基础实践](https://github.com/landon30/Bulls/wiki/git-basic-practice)
++ [Markdown基础](https://github.com/landon30/Bulls/wiki/markdown-basic)
++ [wget批量下载gitlab上传的文件](https://github.com/landon30/Bulls/wiki/wget-batch-download-gitlab-uploads)
 
 ## JNI/Lua系列
 + [JNI测试](https://github.com/landon30/Bulls/wiki/jni-cpp-build)

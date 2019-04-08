@@ -126,7 +126,8 @@
 ## 其他工具和参考
 1. 其他类似工具(可能更强大 但是我个人还是偏向sun的btrace)
    - https://github.com/alibaba/jvm-sandbox
-   - https://github.com/oldmanpushcart/greys-anatomy
+   - https://github.com/oldmanpushcart/greys-anatomy
+   - https://github.com/alibaba/arthas/
 2. 参考
    - http://calvin1978.blogcn.com/articles/btrace1.html
    - http://jm.taobao.org/2010/11/11/509/

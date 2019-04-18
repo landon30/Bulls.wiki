@@ -1,3 +1,5 @@
+## jackson实现的LRUMap(LinkedHashMap + ReentrantReadWriteLock)引起的死循环问题
+
 1. 线上服无法登录，通过监控发现有几个逻辑cpu占用都到了100%
       - 和腾讯线上运维联系，确认Java下某个逻辑线程CPU占用一直占用100%，并确认了线程堆栈(top + jstack)
       - 确认线程堆栈是jackson#LRUMap.put#HashMap.resize#LinkedHashMap.transfer

@@ -1,4 +1,4 @@
-## 关于git分支合并的一个插曲(chery-pick的ABA问题)
+## 关于git分支合并的一个插曲(cherry-pick的ABA问题)
 
 1. 场景复现
 

@@ -165,16 +165,18 @@
 
    - 使用cherry-pick存在ABA问题
 
+     - ![](https://raw.githubusercontent.com/clumsyme/blogs/master/imgs/cherry-merge/error.png)
+
    - 如果在master发现线上的bug，则不直接在master修改
 
    - 而是在pre-relese分支创建一个bug-fix分支，修改，然后分别合并到master/pre-release
-
+   
      > 如果可以在pre-release修改，就改完后直接合回master
      >
      > 注：正式线上会是online
 
    - 或者说
-
+   
      1. master发现bug，fixed了一个commit
      2. cherry-pick到pre-release了
      3.  如果此时pre-release发现该bug还有问题，需要继续修改
@@ -182,7 +184,17 @@
         - 在bug-fix上继续修改，修正后再合并
 
    - 或者说从master cherry pick到pre-release
-
+   
      - 加上-x选项 即git cherry-pick -x commitId
      -  (cherry picked from commit ...)
      - 在pre-release分支向master分支合并的时候关注一下原始的commit是否出现ABA问题，做一下相关检查即可
+   
+9. 2019.9.29 讨论结果
+
+   - 遇到一个bug，优先在线上分支修改
+     - online切bug-fix分支
+     - pre-release根据选择是切分支还是直接在pre-release修改
+     - pre-release可以直接合并回master
+   - 放弃在master修改bug，然后cherry-pick
+     - 因为cherry-pick的ABA问题
+   - 客户端之前的做法是master和pre-release相互cherry-pick，不merge，也没问题（只要cherry-pick和merge不一起）

@@ -198,3 +198,4 @@
    - 放弃在master修改bug，然后cherry-pick
      - 因为cherry-pick的ABA问题
    - 客户端之前的做法是master和pre-release相互cherry-pick，不merge，也没问题（只要cherry-pick和merge不一起）
+   - 如果一定要使用cherry-pick，一定要注意问题（ABA问题，不和merge一起，-x选项等）

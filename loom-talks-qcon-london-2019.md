@@ -1,4 +1,4 @@
-## 读书笔记-Why Continuations are Coming to Java
+## 翻译笔记-Why Continuations are Coming to Java
 
 ### [QCon London 2019- Why Continuations are Coming to Java](https://www.infoq.com/presentations/continuations-java/)
 

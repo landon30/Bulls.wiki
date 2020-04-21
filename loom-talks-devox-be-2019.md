@@ -1,4 +1,4 @@
-## 读书笔记-Project Loom: Helping Write Concurrent Applications on the Java Platform by Ron Pressler
+## 翻译笔记-Project Loom: Helping Write Concurrent Applications on the Java Platform by Ron Pressler
 
 ### [Devoxx BE 2019- Project Loom: Helping Write Concurrent Applications on the Java Platform by Ron Pressler](https://www.youtube.com/watch?v=lIq-x_iI-kc&feature=youtu.be)
 

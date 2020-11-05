@@ -48,12 +48,13 @@
 + [关闭终端进程不退出的方法](https://github.com/landon30/Bulls/wiki/nohup-run-server)
 + [线上问题排查定位实战](https://github.com/landon30/Bulls/wiki/online-problems-practice)
 
-## blogjava 精华
+## blogjava 摘选
 + [分布式游戏服务器技术调研(MMO)](https://github.com/landon30/Bulls/wiki/mmo--distributed-architecture-research)
 + [Game Loop](https://github.com/landon30/Bulls/wiki/game-loop)
 + [读书笔记#Netty权威指南2](https://github.com/landon30/Bulls/wiki/netty-guide-2-reading-notes)
 + [读书笔记#Java7并发编程实战手册](https://github.com/landon30/Bulls/wiki/java7-concurrent-reading-notes)
 + [一个入门rpc框架的分析学习](https://github.com/landon30/Bulls/wiki/rpc-sample-analysis)
++ [Java MMO手游整体服务器架构设计摘要](https://github.com/landon30/Bulls/wiki/java-mmo-architecture)
 
 
 ## Java游戏服务器日常系列

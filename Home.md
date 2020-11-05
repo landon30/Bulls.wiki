@@ -56,6 +56,7 @@
 + [一个入门rpc框架的分析学习](https://github.com/landon30/Bulls/wiki/rpc-sample-analysis)
 + [Java MMO手游整体服务器架构设计摘要](https://github.com/landon30/Bulls/wiki/java-mmo-architecture)
 + [手游Java游戏服务器线上真实案例分析](https://github.com/landon30/Bulls/wiki/mobile-games-issues)
++ [网络游戏的网络协议设计之防外挂](https://github.com/landon30/Bulls/wiki/anti-plug-practice)
 
 
 ## Java游戏服务器日常系列

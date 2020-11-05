@@ -50,6 +50,7 @@
 
 ## blogjava 精华
 + [分布式游戏服务器技术调研(MMO)](https://github.com/landon30/Bulls/wiki/mmo--distributed-architecture-research)
++ [Game Loop](https://github.com/landon30/Bulls/wiki/game-loop)
 
 
 ## Java游戏服务器日常系列

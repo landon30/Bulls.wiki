@@ -51,6 +51,7 @@
 ## blogjava 精华
 + [分布式游戏服务器技术调研(MMO)](https://github.com/landon30/Bulls/wiki/mmo--distributed-architecture-research)
 + [Game Loop](https://github.com/landon30/Bulls/wiki/game-loop)
++ [读书笔记#Netty权威指南2](https://github.com/landon30/Bulls/wiki/netty-guide-2-reading-notes)
 
 
 ## Java游戏服务器日常系列

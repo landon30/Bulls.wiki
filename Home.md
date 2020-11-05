@@ -55,6 +55,7 @@
 + [读书笔记#Java7并发编程实战手册](https://github.com/landon30/Bulls/wiki/java7-concurrent-reading-notes)
 + [一个入门rpc框架的分析学习](https://github.com/landon30/Bulls/wiki/rpc-sample-analysis)
 + [Java MMO手游整体服务器架构设计摘要](https://github.com/landon30/Bulls/wiki/java-mmo-architecture)
++ [手游Java游戏服务器线上真实案例分析](https://github.com/landon30/Bulls/wiki/mobile-games-issues)
 
 
 ## Java游戏服务器日常系列

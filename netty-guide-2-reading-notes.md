@@ -1,3 +1,4 @@
+### Netty权威指南2-读书笔记
 #### UNIX网络编程5种I/O模型
 * I/O 复用模型（最大的优势是多路复用）  
 	Linux提供select/poll，进程通过将一个或多个fd传递给select或poll系统调用，阻塞在select操作上，这样select/poll可以帮我们侦测多个fd是否处于就绪状态。select/poll是顺序扫描fd是否就绪，而且支持的fd数量有限，因此它的使用受到了一些制约。Linux还提供了一个epoll系统调用，epoll使用基于事件驱动方式代替顺序扫描，因此性能更高。当有fd就绪时，立即回调函数rollback

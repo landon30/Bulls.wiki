@@ -60,6 +60,7 @@
 + [读书笔记#大型网站技术架构-核心技术原理与案例分析](https://github.com/landon30/Bulls/wiki/website-architecture-reading-notes)
 + [Networking Basics：TCP and UDP Basics](https://github.com/landon30/Bulls/wiki/tcp-ip-basics)
 + [游戏服务器基础设计文档和规范](https://github.com/landon30/Bulls/wiki/game-server-basic-design)
++ [网络游戏同步基础](https://github.com/landon30/Bulls/wiki/network-synchronization-basics)
 
 
 ## Java游戏服务器日常系列

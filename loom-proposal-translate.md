@@ -58,7 +58,7 @@ Java虚拟机上编写的很多应用程序都是并发的，比如服务器和�
 
 
 
-正如我们将看到的，线程不是原子构造，而是由两个关注点组成的：scheduler和continuation。我们当前的意图是将这两个问题分开，并在这两个构建块之上实现Java FIber。尽管Fiber是该项目的主要动机，但也要在面对用户的抽象中添加了continuations，因为continuations还有其他用途。[如 Python's generators)](https://wiki.python.org/moin/Generators)
+正如我们将看到的，线程不是原子构造，而是由两个关注点组成的：scheduler和continuation。我们当前的意图是将这两个问题分开，并在这两个构建块之上实现Java FIber。尽管Fiber是该项目的主要动机，但也要在面对用户的抽象中添加了continuations，因为continuations还有其他用途。[如 Python's generators](https://wiki.python.org/moin/Generators)
     
 
 > landon: loom除了有Fiber外，continuations也被暴露被用户。这里提到了python的generator的例子，其中yield是关键。可参考[Improve Your Python: 'yield' and Generators Explained](https://jeffknupp.com/blog/2013/04/07/improve-your-python-yield-and-generators-explained/)

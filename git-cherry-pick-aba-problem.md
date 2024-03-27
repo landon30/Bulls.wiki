@@ -107,7 +107,7 @@
    >
    > 10. 注意：
    >
-   >     - 这只是一个sample，因为实际上应该要在pre-release切分支，如果在mater切，则会把master的版本内容merge到pre-release
+   >     - 这只是一个sample，因为实际上应该要在pre-release切分支，如果在master切，则会把master的版本内容merge到pre-release
    >
    > 11. 其他的办法
    >
